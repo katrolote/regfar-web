@@ -24,5 +24,7 @@ Abrir `index.html` en el navegador, o:
 python -m http.server 5510
 ```
 
-## Publicar gratis
-En GitHub: **Settings → Pages → Branch: main / (root)**.
+## Web publicada
+**https://katrolote.github.io/regfar-web/** (versión en inglés: `?lang=en`)
+
+Se publica automáticamente con GitHub Actions (`.github/workflows/pages.yml`) cada vez que se sube un cambio a `main`.
